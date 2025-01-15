@@ -7,7 +7,7 @@ Lab 01 Task 02 Project Profile
 * What sets Wegistweg apart from other platforms are some advanced marketing features:
   * Social Proof: Customers can see how other customers are behaving. For example, they may get notified, when other users buy products or 
     leavereviews.
-  * FOMO Marketing: ${ProjectName} is specialized in the sale of products with limited quantity. It provides functionalities to highlight this 
+  * FOMO Marketing: wegistweg is specialized in the sale of products with limited quantity. It provides functionalities to highlight this 
     property likedisplaying real time stock availability or notifying customers when products they're interested in are running low.
 **Target group: Which roles/user groups does the web application address?**
 * Shop Owners
